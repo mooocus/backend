@@ -1,5 +1,10 @@
+.venv/
 .env
-*.pem
+.env.*
 firebase-service-account.json
+keys/
+scanner-keys.json
 __pycache__/
-.pytest_cache/
+**/__pycache__/
+.git/
+*.zip
